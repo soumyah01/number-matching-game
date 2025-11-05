@@ -1,50 +1,54 @@
-# Welcome to your Expo app 👋
+# Number Match Puzzle – React Native (Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A number-matching puzzle game built in **React Native** inspired by *Number Master* by KiwiFun.
 
-## Get started
+---
 
-1. Install dependencies
+## 🎮 Gameplay Rules
 
-   ```bash
-   npm install
-   ```
+- Tap two cells to match.
+- Cells match if:
+  - They are **equal**, or
+  - Their **sum = 10**.
+- Matched cells stay visible but fade.
+- Invalid matches cause the grid to **shake**.
+- You can add new rows (max 3).
+- Each level must be completed within **2 minutes**.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🧱 Levels
 
-In the output, you'll find options to open the app in a
+| Level | Grid Size | Description |
+|-------|------------|--------------|
+| 1 | 4 × 3 | Basic numbers |
+| 2 | 5 × 3 | More cells |
+| 3 | 6 × 3 | Hardest grid |
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## ⚙️ Tech Stack
 
-## Get a fresh project
+- React Native (Expo SDK)
+- React Hooks for state
+- Animated API for shake feedback
+- Optional Expo AV for sound
+- Functional component-based architecture
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
-```
+## 🕹️ Controls
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+| Action | Effect |
+|---------|--------|
+| Tap two equal numbers | Fades both cells |
+| Tap numbers that sum to 10 | Fades both cells |
+| Invalid match | Shake animation |
+| “+ Add Row” button | Adds new random numbers |
+| Time runs out | Level fails |
+| All matched | Level complete popup |
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🧩 Project Structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
